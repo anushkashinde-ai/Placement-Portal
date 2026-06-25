@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PlaceHub - Online Placement Portal
 
 PlaceHub is a full-stack online placement portal built using the MERN stack (MongoDB, Express.js, React.js, Node.js). It supports three roles: Students, Recruiters, and Admins.
@@ -71,3 +72,7 @@ PlaceHub is a full-stack online placement portal built using the MERN stack (Mon
 
 ## License
 MIT
+=======
+# Placement-Portal
+MERN Stack Placement Portal
+>>>>>>> 699a7e77b2bf32eaa8f93d6780df028b1339251a
